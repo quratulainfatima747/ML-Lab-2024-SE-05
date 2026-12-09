@@ -1,2 +1,0 @@
-[tool.vercel]
-entrypoint = "Drive_Files_Lab07.backend.app.main:app"

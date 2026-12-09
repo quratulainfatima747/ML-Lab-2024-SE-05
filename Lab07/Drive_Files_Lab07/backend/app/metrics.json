@@ -1,9 +1,0 @@
-{
-  "rows_used": 3828,
-  "train_rows": 3062,
-  "test_rows": 766,
-  "test_mae_lakh": 1.243240859320276,
-  "test_rmse_lakh": 1.8308855534667843,
-  "test_r2": 0.8972294051164721,
-  "data_filter": "Cash; six Lab 06 models; year 2005\u20132018; Petrol/CNG; price 1\u201340 lakh; mileage 1,000\u2013300,000 km"
-}
