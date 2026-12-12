@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pakistan Used Car Price Estimator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">USED CAR PRICE ESTIMATOR</p>
+      <h1>Get a guided price estimate</h1>
+      <p class="intro">Enter the car details below to receive an estimated market price.</p>
+    </header>
+    <section class="card">
+      <form id="car-form">
+        <div class="grid">
+          <label>Brand<select id="brand" required><option value="">Loading choices…</option></select></label>
+          <label>Model<select id="model" required><option value="">Choose brand first</option></select></label>
+          <label>Fuel type<select id="fuel" required><option value="">Loading choices…</option></select></label>
+          <label>Year<input id="year" type="number" min="1980" max="2026" value="2016" required></label>
+          <label class="wide">Mileage (km)<input id="km" type="number" min="0" max="1000000" step="1" value="60000" required></label>
+        </div>
+        <button id="submit" type="submit">Estimate price</button>
+      </form>
+      <p id="status" class="status" role="status"></p>
+      <div id="result" class="result" hidden>
+        <p class="eyebrow">ESTIMATED PRICE</p>
+        <p id="price" class="price"></p>
+        <p id="warning" class="warning"></p>
+      </div>
+    </section>
+    <footer>Educational project · Estimate is not a guaranteed market quote.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

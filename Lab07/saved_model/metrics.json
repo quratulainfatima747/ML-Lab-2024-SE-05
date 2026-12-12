@@ -1,0 +1,16 @@
+{
+  "rows_used": 20193,
+  "test_rows": 4039,
+  "mae_lakh": 2.3621,
+  "rmse_lakh": 5.1925,
+  "r2": 0.6684,
+  "target": "Price_lakh (PKR lakh)",
+  "features": [
+    "Brand",
+    "Model",
+    "Fuel",
+    "Year",
+    "KMs Driven"
+  ],
+  "algorithm": "Linear Regression"
+}
