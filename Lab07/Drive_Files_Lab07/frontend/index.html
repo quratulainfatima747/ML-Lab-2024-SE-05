@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b35">
+  <title>Drive Files AI | Pakistan Used Car Estimate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><span class="brand-mark">F</span><span>drivefiles<span class="brand-ai">.ai</span><small>SMARTER CAR DECISIONS</small></span></a>
+  <nav><a href="#estimator">Price estimator</a><a href="#how">How it works</a><span class="api-pill"><i></i><span id="apiStatus">Connecting API</span></span></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> PAKISTAN USED CAR INTELLIGENCE</div>
+      <h1>Know the value.<br><em>Drive with confidence.</em></h1>
+      <p class="hero-lead">A smarter starting point for your next car decision. Get an AI-powered price estimate based on real used-car listings from Pakistan.</p>
+      <a class="primary-link" href="#estimator">Estimate a car <b>↗</b></a>
+      <div class="hero-proof"><div class="proof-icon">✦</div><div><strong>Trained on local listings</strong><small>Multiple Linear Regression · Lab 06 model</small></div></div>
+    </div>
+    <div class="hero-image-wrap">
+      <img class="hero-image" src="/assets/hero-car.png" alt="Realistic silver sedan at golden hour">
+      <div class="image-tag"><span>✦</span> YOUR NEXT MOVE, MADE CLEAR</div>
+      <div class="hero-stat"><small>BUILT FOR</small><strong>Pakistan</strong><span>PKR · Local car models</span></div>
+    </div>
+    <div class="hero-bottom"><span>01 / ESTIMATE WITH CLARITY</span><span>DESIGNED FOR EVERYDAY DRIVERS</span></div>
+  </section>
+
+  <section class="estimator-section" id="estimator">
+    <div class="section-intro"><div class="eyebrow dark"><span></span> THE SMART ESTIMATOR</div><h2>Let's find your car's<br><em>estimated value.</em></h2><p>Choose your car details below. Our saved ML model will do the rest.</p></div>
+    <div class="estimator-card">
+      <div class="form-head"><div><span class="step-label">YOUR CAR DETAILS</span><h3>Build your estimate</h3></div><div class="form-number">01 <span>/ 01</span></div></div>
+      <form id="estimateForm">
+        <div class="field-grid">
+          <label class="field"><span>Car model</span><select id="model" required><option value="">Loading models…</option></select><small>Select a supported model</small></label>
+          <label class="field"><span>Manufacturing year</span><select id="year" required></select><small>Available range: 2005–2018</small></label>
+          <label class="field"><span>Mileage (kilometres)</span><input id="km" type="number" min="1000" max="300000" step="500" placeholder="e.g. 85000" required><small>Between 1,000 and 300,000 km</small></label>
+          <label class="field"><span>Fuel type</span><select id="fuel" required><option value="">Loading choices…</option></select><small>Petrol or CNG</small></label>
+        </div>
+        <div class="form-footer"><div class="privacy-note"><span>✓</span> Your details are used only for this estimate.</div><button id="submitBtn" type="submit">Calculate estimate <span>↗</span></button></div>
+      </form>
+      <div id="errorBox" class="error-box" role="alert" hidden></div>
+      <div id="result" class="result" hidden aria-live="polite">
+        <div class="result-top"><span class="step-label">YOUR ESTIMATED VALUE</span><span class="result-check">✓ ESTIMATE READY</span></div>
+        <div class="price-line"><span>PKR</span><strong id="priceLakh">—</strong><small>LAKH</small></div>
+        <div class="price-exact" id="priceExact"></div>
+        <p class="result-warning" id="warning"></p>
+        <button class="outline-button" type="button" id="resetBtn">Estimate another car ↗</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section" id="how">
+    <div class="how-heading"><div class="eyebrow"><span></span> SIMPLE BY DESIGN</div><h2>From car details<br>to <em>clear direction.</em></h2></div>
+    <div class="how-steps">
+      <article><span>01</span><div class="step-icon">⌕</div><h3>Choose your car</h3><p>Enter the model, year, mileage and fuel type.</p></article>
+      <article><span>02</span><div class="step-icon">✳</div><h3>Model calculates</h3><p>FastAPI validates your details and calls the saved ML pipeline.</p></article>
+      <article><span>03</span><div class="step-icon">↗</div><h3>See the estimate</h3><p>Get an indicative value in Pakistani rupees.</p></article>
+    </div>
+  </section>
+  <section class="disclaimer"><span>GOOD TO KNOW</span><p>This is an educational machine-learning project, not a formal valuation. The model uses historical classified listings and a limited set of features. Vehicle condition, variant, city, documentation and current market demand can change the actual price.</p></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">F</span><span>drivefiles<span class="brand-ai">.ai</span><small>SMARTER CAR DECISIONS</small></span></a><span>LAB 07 · FROM TRAINED MODEL TO REAL USE</span><span>© 2026 DRIVE FILES AI</span></footer>
+<script src="/assets/app.js"></script>
+</body></html>
