@@ -1,4 +1,0 @@
-"""Explicit Vercel FastAPI entrypoint."""
-from api.main import app
-
-__all__ = ["app"]

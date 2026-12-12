@@ -1,7 +1,0 @@
-[project]
-name = "used-car-price-estimator-lab07"
-version = "1.0.0"
-requires-python = ">=3.10"
-
-[tool.vercel]
-entrypoint = "Drive_Files_Lab07.backend.app.main:app"
