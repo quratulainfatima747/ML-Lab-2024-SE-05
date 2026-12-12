@@ -1,7 +1,0 @@
-{
-  "model_name": "Lab 06 Multiple Linear Regression",
-  "target": "Price_lakh",
-  "currency": "PKR",
-  "unit": "lakh",
-  "training_rows": 3828
-}
