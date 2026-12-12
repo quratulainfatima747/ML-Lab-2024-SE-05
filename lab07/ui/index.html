@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <title>Pakistan Used Car Price Estimator</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <section class="visual-hero" aria-label="Featured car">
+    <div class="hero-shade"></div>
+    <div class="visual-hero-copy">
+      <span class="eyebrow">PAKISTAN · USED CAR MARKET</span>
+      <p class="hero-kicker">MAKE YOUR NEXT MOVE WITH CONFIDENCE</p>
+      <h2>Every car has a story.<br><span>Know its value.</span></h2>
+      <p class="hero-description">A smart, simple estimate for your next drive.</p>
+      <a class="hero-cta" href="#estimator">Estimate a car <span>↘</span></a>
+    </div>
+    <div class="hero-caption"><span class="caption-dot"></span> FEATURED · COROLLA</div>
+  </section>
+
+  <main class="wrap" id="estimator">
+    <header>
+      <div class="tag">MACHINE LEARNING <span>•</span> LAB 06 / LAB 07</div>
+      <h1>Pakistan Used Car<br><span>Price Estimator</span></h1>
+      <p class="sub">Enter a few details and get an estimated price powered by a machine-learning model.</p>
+    </header>
+    <section class="card">
+      <div class="section-title"><span class="title-mark"></span><div><small>LET'S GET STARTED</small><h2>Enter car details</h2></div></div>
+      <form id="form">
+        <label>Car model<select id="model" required></select></label>
+        <div class="grid">
+          <label>Manufacturing year<select id="year" required></select></label>
+          <label>Fuel type<select id="fuel" required></select><span class="field-hint">Supported by the trained model: Petrol and CNG.</span></label>
+        </div>
+        <div class="grid"><label>Registered city<select id="city" required></select></label><label>Condition<select id="condition" required></select></label></div>
+        <label>Mileage (kilometres)<input id="km" type="number" min="1000" max="300000" step="500" value="85000" required><span class="field-hint">Enter the total kilometres driven.</span></label>
+        <button id="submit" type="submit">Estimate car price <span>→</span></button>
+      </form>
+      <div id="error" class="error" role="alert"></div>
+    </section>
+    <section id="result" class="result hidden"><div class="section-title">Estimated price</div><div id="price" class="price"></div><div id="pkr" class="pkr"></div><p id="warning" class="warning"></p></section>
+    <footer><span id="status">Checking API…</span><span>Prices shown in PKR · lakh</span></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "brand": "optional display only",
+  "model": [
+    "Mehran VXR",
+    "Alto",
+    "Cultus VXR",
+    "City IVTEC",
+    "Civic VTi Oriel Prosmatec",
+    "Corolla GLI"
+  ],
+  "year": {
+    "min": 2005,
+    "max": 2018
+  },
+  "km": {
+    "min": 1000,
+    "max": 300000
+  },
+  "fuel": [
+    "Petrol",
+    "CNG"
+  ]
+}
