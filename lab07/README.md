@@ -25,6 +25,7 @@ This repository contains a deployable FastAPI website. It follows the Lab 06 sel
 - `POST /predict` — estimate endpoint
 
 The website calls relative API paths on the same origin, so no separate API domain, CORS configuration, API key, or external API is required.
+https://driveeefile.vercel.app/
 
 
 ## Additional listing details
